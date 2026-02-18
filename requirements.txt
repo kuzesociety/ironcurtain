@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+pandas
+numpy
+nba_api
+python-multipart
+scikit-learn
+jinja2
